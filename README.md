@@ -1,22 +1,22 @@
 # Quran
 
-Run `node server.mjs` in this directory and open http://127.0.0.1:4173/.
-The server listens only on this computer. Stop it with Ctrl+C.
+**[Listen to the Quran on GitHub Pages](https://quranpath.github.io/quran.github.io/)**
 
-The player starts audio on demand. Local playback uses audio/001.mp3
-through audio/114.mp3 with HTTP byte ranges. The audio directory is excluded
-from Git. On GitHub Pages, or if a local file is unavailable, the player
-streams from MP3Quran. That requires internet access. Keep the relative
-paths intact when hosting in a subdirectory.
+Stream all 114 surahs recited by Mishary Rashid Alafasy in the Hafs ‘an ‘Asim narration. Select a surah to start listening, or choose **Play all** to begin with Al-Fatihah.
 
-The space bar pauses or resumes playback when no control has focus.
-Select a surah’s three-dot menu to save a favorite or add it to a playlist.
-Playlists, history and favorites stay in the browser for that
-site. They do not sync between localhost and a published site.
+[![Open the Quran player](landscape.png)](https://quranpath.github.io/quran.github.io/)
 
-## Credits
+## Using the player
 
-- Mishary Rashid Alafasy, Hafs ‘an ‘Asim, via [MP3Quran](https://www.mp3quran.net/eng/afs).
-- Chapter metadata via [Quran.com](https://api.quran.com/api/v4/chapters).
-- [Lucide](https://lucide.dev) icons, see lucide-license.txt.
-- Original AI-generated cover artwork.
+- Search by surah number, Arabic name, transliteration, or English meaning.
+- Select the heart to save a favorite. Open the three-dot menu to add a surah to a playlist.
+- Open **My Library** to return to your favorites, playlists, and listening history.
+- On a phone, tap the current surah in the bottom player to expand the controls.
+
+Your library is saved in the current browser on this device.
+
+## Hosting and credits
+
+GitHub Pages serves the website from the root of the `main` branch. The player streams audio on demand from [MP3Quran](https://www.mp3quran.net/eng/afs), so listening requires an internet connection.
+
+Chapter names and verse counts come from [Quran.com](https://api.quran.com/api/v4/chapters). The player uses [Lucide icons](lucide-license.txt) and original AI-generated artwork.
