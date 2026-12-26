@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quran</title>
+<meta name="description" content="Stream all 114 surahs of the Holy Quran recited by Mishary Rashid Alafasy.">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css?v=6">
+<script defer src="data.js?v=6"></script><script defer src="app.js?v=6"></script>
+</head>
+<body>
+<a class="skip" href="#songs">Skip to surahs</a>
+<header>
+<div class="logo"><img src="mark.svg" alt="">Quran</div>
+<div class="links"><button id="home">Listen</button><button id="profile">Favorites</button><button id="history">History</button></div>
+<div class="tools"><button id="theme" title="Dark mode" data-icon="moon"></button><button id="menu" title="My library" aria-expanded="false"><span data-icon="library-big"></span>My Library</button></div>
+</header>
+<div id="shade"></div>
+<aside>
+<div class="section"><button id="close" title="Close library" data-icon="x"></button>My Library<button title="New playlist" id="add" data-icon="plus"></button></div>
+<div class="chips"><button id="albums">Albums</button><button id="playlists">Playlists</button></div>
+<nav id="library"></nav>
+<nav id="lists"></nav>
+</aside>
+<main>
+<section>
+<div class="album">
+<div id="kind"></div>
+<h1 id="title">The Holy Quran</h1>
+<div class="meta">Mishary Rashid Alafasy<span id="meta"></span></div>
+<div class="actions">
+<button id="play" class="solid" title="Play" data-icon="play"></button>
+<button id="shuffle" title="Shuffle play"><span data-icon="shuffle"></span>Shuffle</button>
+</div>
+</div>
+</section>
+<div class="collection">
+<div class="bar"><h2>Surahs</h2><span id="count"></span>
+<label class="search"><span data-icon="search"></span><input id="search" type="search" placeholder="Search surahs" aria-label="Search surahs"></label>
+<button id="sort"></button>
+<button id="save" title="Add to playlist" data-icon="circle-plus"></button>
+<button id="more" title="Collection options" data-icon="ellipsis"></button>
+</div>
+<div id="songs" tabindex="-1"></div>
+<footer>Recitations from <a href="https://www.mp3quran.net/eng/afs">MP3Quran</a> · Chapter names from <a href="https://quran.com">Quran.com</a></footer>
+</div>
+</main>
+<div class="dock">
+<div class="player"><img src="cover.png" alt=""><div class="info">
+<strong id="track"></strong><small id="artist">Mishary Rashid Alafasy</small></div>
+<button id="like" title="Add to Liked Surahs" data-icon="circle-plus"></button></div>
+<div class="middle"><div class="controls">
+<button id="mix" title="Shuffle" data-icon="shuffle"></button>
+<button id="prev" title="Previous" data-icon="skip-back"></button>
+<button class="solid" id="toggle" title="Play" data-icon="play"></button>
+<button id="next" title="Next" data-icon="skip-forward"></button>
+<button id="loop" title="Repeat" data-icon="repeat"></button>
+</div>
+<div class="timeline"><time id="elapsed">0:00</time><input type="range" id="seek" value="0" aria-label="Playback position" step=".1"><time id="total"></time></div></div>
+<div class="right"><button id="queue" title="Playing Next" data-icon="list-music"></button><button id="mute" title="Mute" data-icon="volume-2"></button><input id="volume" aria-label="Volume" type="range" step=".01" min="0" max="1" value=".8"><button id="full" title="Full screen" data-icon="maximize-2"></button></div>
+</div>
+<div id="popup" hidden></div>
+<dialog><form><h2>New Playlist</h2><input id="name" maxlength="48" placeholder="Playlist name" aria-label="Playlist name" required><div><button type="button" id="cancel">Cancel</button><button>Create</button></div></form></dialog>
+<audio preload="none"></audio>
+</body></html>
